@@ -1,0 +1,6 @@
+.build/
+.swiftpm/
+NeoIsland.app/
+NeoIsland.dmg
+*.o
+.DS_Store
