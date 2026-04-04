@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>NeoIsland — Your Mac. Now with a notch.</title>
+  <meta name="description" content="NeoIsland adds a pixel-perfect MacBook Pro notch to any Mac. Click-through, always-on-top, near-zero resources. 127 lines of pure Swift.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="NeoIsland — Your Mac. Now with a notch.">
+  <meta property="og:description" content="A pixel-perfect MacBook Pro notch for any Mac. Lightweight. Native. Zero dependencies.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dragontat.github.io/neo-island/">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NeoIsland — Your Mac. Now with a notch.">
+  <meta name="twitter:description" content="A pixel-perfect MacBook Pro notch for any Mac. Lightweight. Native. Zero dependencies.">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://dragontat.github.io/neo-island/">
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ── Language Toggle ─────────────────────────────────────── -->
+<button id="lang-toggle" class="lang-toggle" aria-label="Switch language">
+  <span class="en-label">EN</span>
+  <span class="separator">|</span>
+  <span class="zh-label">中文</span>
+</button>
+
+<!-- ══════════════════════════════════════════════════════════
+     HERO
+     ══════════════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero__badge">
+    <span>macOS 13+</span>
+    <span class="dot"></span>
+    <span>37.5 KB</span>
+    <span class="dot"></span>
+    <span>MIT License</span>
+  </div>
+
+  <h1 class="hero__title"
+      data-zh="你的 Mac。&NewLine;现在有刘海了。">Your Mac.<br>Now with a notch.</h1>
+
+  <p class="hero__subtitle"
+     data-zh="NeoIsland 为任意 Mac 添加像素级还原的 MacBook Pro 风格刘海 —— 点击穿透、始终置顶、几乎零占用。">
+    NeoIsland adds a pixel-perfect MacBook Pro notch to any Mac —<br>
+    click-through, always-on-top, zero resources.
+  </p>
+
+  <p class="hero__subtitle-zh">为你的 Mac 添加真实的刘海体验。</p>
+
+  <a class="hero__cta"
+     href="https://github.com/DragonTAT/neo-island/releases/download/v1.0/NeoIsland.dmg"
+     data-download="primary">
+    ↓ Download for macOS
+    <span class="hero__cta-size">— 37.5 KB</span>
+  </a>
+
+  <img class="hero__visual"
+       src="assets/notch-demo.svg"
+       alt="MacBook screen with NeoIsland notch at top center"
+       width="560" height="360">
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     FEATURES
+     ══════════════════════════════════════════════════════════ -->
+<section class="features">
+  <div class="container">
+    <div class="features__header animate-on-scroll">
+      <p class="section__label" data-zh="功能特性">Features</p>
+      <h2 class="section__heading" data-zh="精心打磨的每一处细节。">Crafted down to<br>the last pixel.</h2>
+    </div>
+
+    <div class="features__grid">
+
+      <!-- Pixel-Perfect -->
+      <div class="feature-card animate-on-scroll">
+        <svg class="feature-card__icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="8" y="4" width="24" height="6" rx="3" fill="currentColor" opacity="0.8"/>
+          <rect x="8" y="4" width="24" height="6" rx="3" fill="currentColor" opacity="0.2"/>
+          <!-- notch shape -->
+          <path d="M14,4 L26,4 L26,4 L26,10 Q26,13 23,13 L17,13 Q14,13 14,10 Z" fill="currentColor"/>
+        </svg>
+        <h3 class="feature-card__title" data-zh="像素级还原">Pixel-Perfect</h3>
+        <p class="feature-card__desc" data-zh="尺寸与形状与真实 MacBook Pro 刘海完全一致，精确到像素。">Sized and shaped to match the real MacBook Pro notch exactly — down to the 10pt corner radius.</p>
+      </div>
+
+      <!-- Click-Through -->
+      <div class="feature-card animate-on-scroll">
+        <svg class="feature-card__icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+          <path d="M15 20 L25 20 M20 15 L20 25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.3"/>
+          <path d="M16 16 L24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <h3 class="feature-card__title" data-zh="点击穿透">Click-Through</h3>
+        <p class="feature-card__desc" data-zh="点击、拖拽均不受影响，刘海对所有鼠标事件完全透明。">Tap, click, drag — the notch never intercepts your interactions. Full mouse-event transparency.</p>
+      </div>
+
+      <!-- Always on Top -->
+      <div class="feature-card animate-on-scroll">
+        <svg class="feature-card__icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="6" y="18" width="28" height="16" rx="3" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+          <rect x="10" y="12" width="20" height="14" rx="3" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+          <rect x="14" y="6" width="12" height="12" rx="3" fill="currentColor" opacity="0.8"/>
+        </svg>
+        <h3 class="feature-card__title" data-zh="始终置顶">Always on Top</h3>
+        <p class="feature-card__desc" data-zh="悬浮于所有窗口、所有虚拟桌面和所有全屏应用之上。">Floats above every window, every Space, every full-screen app — always present, never hidden.</p>
+      </div>
+
+      <!-- Near-Zero Resources -->
+      <div class="feature-card animate-on-scroll">
+        <svg class="feature-card__icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="13" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+          <path d="M20 7 A13 13 0 0 1 20 33" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.15"/>
+          <!-- needle at near-zero -->
+          <line x1="20" y1="20" x2="10" y2="18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="20" cy="20" r="2" fill="currentColor"/>
+        </svg>
+        <h3 class="feature-card__title" data-zh="几乎零占用">Near-Zero Resources</h3>
+        <p class="feature-card__desc" data-zh="纯原生 AppKit，无 Electron，无后台进程。只是一个窗口。">Pure AppKit. No Electron. No background processes. No daemons. Just a single transparent window.</p>
+      </div>
+
+      <!-- Display-Aware -->
+      <div class="feature-card animate-on-scroll">
+        <svg class="feature-card__icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="4" y="10" width="22" height="16" rx="3" stroke="currentColor" stroke-width="1.5" opacity="0.5"/>
+          <rect x="22" y="14" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.5" opacity="0.8"/>
+          <!-- connecting line -->
+          <line x1="26" y1="26" x2="26" y2="30" stroke="currentColor" stroke-width="1.5" opacity="0.4"/>
+        </svg>
+        <h3 class="feature-card__title" data-zh="显示器感知">Display-Aware</h3>
+        <p class="feature-card__desc" data-zh="连接或断开外接显示器时，刘海自动重新定位至主屏幕顶部。">Automatically repositions when you connect or disconnect a display. Follows your main screen.</p>
+      </div>
+
+      <!-- 127 Lines -->
+      <div class="feature-card animate-on-scroll">
+        <svg class="feature-card__icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path d="M8 12 L20 8 L32 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"/>
+          <line x1="8" y1="18" x2="28" y2="18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+          <line x1="8" y1="24" x2="24" y2="24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.4"/>
+          <line x1="8" y1="30" x2="20" y2="30" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.3"/>
+        </svg>
+        <h3 class="feature-card__title" data-zh="仅 127 行">127 Lines</h3>
+        <p class="feature-card__desc" data-zh="整个应用仅 127 行 Swift 代码。完全开源，可在 3 分钟内读完。">The entire app is 127 lines of Swift. Open source, MIT licensed. You can read the whole thing in under 3 minutes.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     HOW IT WORKS / CODE
+     ══════════════════════════════════════════════════════════ -->
+<section class="code-section section">
+  <div class="container">
+    <div class="code-section__layout">
+
+      <div class="code-section__prose animate-on-scroll">
+        <p class="section__label" data-zh="技术原理">Under the hood</p>
+        <h2 class="section__heading" data-zh="简单到不可思议。">Deceptively<br>simple.</h2>
+        <p data-zh="NeoIsland 在屏幕顶部居中创建一个无边框 NSPanel，层级高于状态栏。一个自定义 NSView 用 NSBezierPath 绘制单个黑色圆角矩形——仅下方两角有圆角。">
+          NeoIsland creates a borderless NSPanel at the top-center of your display, one level above the status bar. A custom NSView draws a single black rounded rectangle — bottom corners only — using NSBezierPath.
+        </p>
+        <p data-zh="窗口对所有鼠标事件完全穿透，并通过 collectionBehavior 跟随所有桌面空间。没有守护进程，没有 LaunchAgent，没有系统权限申请。随时通过菜单栏图标退出。">
+          The window ignores all mouse events and follows every Space via <code>collectionBehavior</code>. No daemons. No LaunchAgents. No entitlements. Quit anytime from the menu bar icon.
+        </p>
+      </div>
+
+      <div class="animate-on-scroll">
+        <div class="code-window">
+          <div class="code-window__bar">
+            <div class="code-window__dot code-window__dot--red"></div>
+            <div class="code-window__dot code-window__dot--yellow"></div>
+            <div class="code-window__dot code-window__dot--green"></div>
+            <span class="code-window__filename">NotchView.swift</span>
+          </div>
+          <div class="code-window__body">
+            <pre><code><span class="kw">import</span> <span class="type">AppKit</span>
+
+<span class="kw">final class</span> <span class="type">NotchView</span>: <span class="type">NSView</span> {
+    <span class="kw">private let</span> cornerRadius: <span class="type">CGFloat</span> = <span class="num">10</span>
+
+    <span class="kw">override func</span> <span class="prop">draw</span>(_ dirtyRect: <span class="type">NSRect</span>) {
+        <span class="cmt">// Extend rect upward so top corners are clipped</span>
+        <span class="cmt">// Only bottom corners remain visible</span>
+        <span class="kw">let</span> drawRect = <span class="type">NSRect</span>(
+            x: bounds.<span class="prop">minX</span>,
+            y: bounds.<span class="prop">minY</span>,
+            width: bounds.<span class="prop">width</span>,
+            height: bounds.<span class="prop">height</span> + cornerRadius
+        )
+        <span class="kw">let</span> path = <span class="type">NSBezierPath</span>(
+            <span class="prop">roundedRect</span>: drawRect,
+            <span class="prop">xRadius</span>: cornerRadius,
+            <span class="prop">yRadius</span>: cornerRadius
+        )
+        <span class="type">NSColor</span>.<span class="prop">black</span>.<span class="prop">setFill</span>()
+        path.<span class="prop">fill</span>()
+    }
+}</code></pre>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     DOWNLOAD
+     ══════════════════════════════════════════════════════════ -->
+<section class="download section" id="download">
+  <div class="container">
+    <div class="download__layout">
+
+      <div class="download__card animate-on-scroll">
+        <p class="download__version">v1.0 — Latest Release</p>
+        <p class="download__name">NeoIsland</p>
+        <p class="download__meta">macOS 13.0 Ventura or later &nbsp;·&nbsp; 37.5 KB</p>
+
+        <a class="download__btn-primary"
+           href="https://github.com/DragonTAT/neo-island/releases/download/v1.0/NeoIsland.dmg"
+           data-zh="↓ 下载 .dmg">
+          ↓ Download .dmg
+        </a>
+
+        <a class="download__btn-secondary"
+           href="https://github.com/DragonTAT/neo-island"
+           target="_blank"
+           rel="noopener noreferrer"
+           data-zh="在 GitHub 上查看 →">
+          View on GitHub &nbsp;→
+        </a>
+      </div>
+
+      <div class="download__steps animate-on-scroll">
+        <h3 data-zh="安装步骤">Getting started</h3>
+        <ol class="steps-list">
+          <li class="step">
+            <span class="step__num">1</span>
+            <span class="step__text" data-zh="打开 NeoIsland.dmg">Open <strong>NeoIsland.dmg</strong></span>
+          </li>
+          <li class="step">
+            <span class="step__num">2</span>
+            <span class="step__text" data-zh="将 NeoIsland.app 拖入「应用程序」文件夹">Drag <strong>NeoIsland.app</strong> to Applications</span>
+          </li>
+          <li class="step">
+            <span class="step__num">3</span>
+            <span class="step__text" data-zh="启动应用 —— 刘海立刻出现">Launch — the notch appears instantly</span>
+          </li>
+          <li class="step">
+            <span class="step__num">4</span>
+            <span class="step__text" data-zh="点击菜单栏中的 ▪ 图标随时退出">Click the ▪ menu bar icon to quit anytime</span>
+          </li>
+        </ol>
+
+        <div class="build-block">
+          <div class="build-block__label" data-zh="从源码构建">Build from source</div>
+          <pre>swift build -c release &amp;&amp; bash build.sh</pre>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════════
+     FOOTER
+     ══════════════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__inner">
+      <p class="footer__left">NeoIsland &nbsp;·&nbsp; MIT License &nbsp;·&nbsp; © 2025 DragonTAT</p>
+
+      <div class="footer__motif" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+
+      <nav class="footer__links" aria-label="Footer links">
+        <a href="https://github.com/DragonTAT/neo-island" target="_blank" rel="noopener noreferrer" data-zh="GitHub">GitHub</a>
+        <a href="https://github.com/DragonTAT/neo-island/issues" target="_blank" rel="noopener noreferrer" data-zh="反馈问题">Issues</a>
+        <a href="https://github.com/DragonTAT/neo-island/releases" target="_blank" rel="noopener noreferrer" data-zh="版本历史">Releases</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" fill="transparent"/>
+  <!-- Notch shape: top corners sharp, bottom corners rounded, centered -->
+  <path d="M6,0 L26,0 L26,0 L26,18 Q26,24 20,24 L12,24 Q6,24 6,18 Z" fill="#ffffff"/>
+</svg>
